@@ -191,7 +191,7 @@
       "dist": {
         "integrity": "sha512-1ppdTlXIato3EydwS1HnFOAuUrZ90g7oRKBT529Hn0FhINUw8qwOprCgaBxZUmrDXnd2oYogLP1KBtsNSrL8YA==",
         "shasum": "ca8ae40db87be49670586940278cc4c3857d9901",
-        "tarball": "https://gh-proxy.com/https://github.com/kingcharleslzy-ai/dsh-purge/releases/download/v1.8.27/dsh-purge-community-1.8.27.tgz"
+        "tarball": "https://fastly.jsdelivr.net/gh/a769445961/iOS-@07a56637b62c7a6a77da1e602e0671c376c3ab06/dsh-purge-community-1.8.27.tgz"
       }
     }
   }
